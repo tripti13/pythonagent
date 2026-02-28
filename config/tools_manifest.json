@@ -1,0 +1,19 @@
+{
+  "tools": ["schedule_event", "source_collector", "summarize_sources", "save_topic"],
+  "aliases": {
+    "schedule meeting": "schedule_event",
+    "schedule event": "schedule_event",
+    "book meeting": "schedule_event",
+    "collect sources": "collect_sources",
+    "find sources": "collect_sources",
+    "research": "collect_sources",
+    "search sources": "collect_sources",
+    "collect papers": "collect_sources",
+    "gather sources": "collect_sources",
+    "summarize sources": "summarize_sources",
+    "summarize": "summarize_sources",
+    "save topic": "save_topic",
+    "save": "save_topic",
+    "bookmark topic": "save_topic"
+  }
+}

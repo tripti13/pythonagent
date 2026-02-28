@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.git
+*.md
+docs/
+scripts/
+*.json
+!config/*.json
+.neuro_symbolic_cache

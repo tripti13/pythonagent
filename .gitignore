@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.neuro_symbolic_cache/
+.cursor/
+.DS_Store
+.env
+.env.*
+*.log
